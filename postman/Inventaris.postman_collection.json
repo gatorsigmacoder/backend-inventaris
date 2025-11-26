@@ -1,0 +1,1591 @@
+{
+	"info": {
+		"_postman_id": "f085e679-f2c9-4404-bd08-c4958a4b257a",
+		"name": "Inventaris",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "37536108",
+		"_collection_link": "https://www.postman.com/api-penomoran/workspace/dzx0axqgkd/collection/37536108-f085e679-f2c9-4404-bd08-c4958a4b257a?action=share&source=collection_link&creator=37536108"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "Register",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "name",
+									"value": "toriq",
+									"type": "text"
+								},
+								{
+									"key": "username",
+									"value": "toriq-roja",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "toriqra12@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "@Password123",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}auth/register",
+							"host": [
+								"{{baseUrl}}auth"
+							],
+							"path": [
+								"register"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "CREATED",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "name",
+											"value": "toriq",
+											"type": "text"
+										},
+										{
+											"key": "username",
+											"value": "toriq-roja",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "toriqra12@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "@Password123",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}auth/register",
+									"host": [
+										"{{baseUrl}}auth"
+									],
+									"path": [
+										"register"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "348"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"15c-ZqdlKsao4mW34boe0P3LKIXl/04\""
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 25 Nov 2025 13:34:34 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 201,\n    \"success\": true,\n    \"message\": \"Created\",\n    \"data\": {\n        \"id\": \"a516a367-515e-43f6-a1c9-9dd7b7b50778\",\n        \"name\": \"toriq\",\n        \"username\": \"toriq-roja\",\n        \"email\": \"toriqra12@gmail.com\",\n        \"password\": \"$2b$10$vXDuAYqvVp7Y06KqL2j3qO6lIOG5NgIgTNST5XdaJYc1obdkmYXP2\",\n        \"status\": \"active\",\n        \"created_at\": \"2025-11-25T20:34:34.738Z\",\n        \"updated_at\": \"2025-11-25T20:34:34.738Z\"\n    }\n}"
+						},
+						{
+							"name": "FAIL",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "name",
+											"value": "toriq",
+											"type": "text"
+										},
+										{
+											"key": "username",
+											"value": "toriq-roja",
+											"type": "text"
+										},
+										{
+											"key": "email",
+											"value": "toriqra12@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "@Password123",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}auth/register",
+									"host": [
+										"{{baseUrl}}auth"
+									],
+									"path": [
+										"register"
+									]
+								}
+							},
+							"status": "Internal Server Error",
+							"code": 500,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "84"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"54-nLlC01Hs+iSvAn8xeHlHeUjht7E\""
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 25 Nov 2025 13:39:40 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 500,\n    \"success\": false,\n    \"message\": \"Email or username already registered\"\n}"
+						}
+					]
+				},
+				{
+					"name": "Login",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"const data = pm.response.json();\r",
+									"\r",
+									"pm.environment.set(\"access_token\", data.data.access_token);\r",
+									"pm.environment.set(\"refresh_token\", data.data.refresh_token);"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "email",
+									"value": "toriqra12@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "@Password123",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}auth/login",
+							"host": [
+								"{{baseUrl}}auth"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "email",
+											"value": "toriqra12@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "@Password123",
+											"type": "text"
+										}
+									],
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}auth/login",
+									"host": [
+										"{{baseUrl}}auth"
+									],
+									"path": [
+										"login"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "541"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"21d-Aqj60IKgvRuNa08mXcURcpC+r88\""
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 25 Nov 2025 13:34:40 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 200,\n    \"success\": true,\n    \"message\": \"OK\",\n    \"data\": {\n        \"access_token\": \"{{vault:json-web-token}}\",\n        \"refresh_token\": \"{{vault:json-web-token}}\"\n    }\n}"
+						},
+						{
+							"name": "FAIL",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "urlencoded",
+									"urlencoded": [
+										{
+											"key": "email",
+											"value": "toriqra122@gmail.com",
+											"type": "text"
+										},
+										{
+											"key": "password",
+											"value": "@Password123",
+											"type": "text"
+										}
+									]
+								},
+								"url": {
+									"raw": "{{baseUrl}}auth/login",
+									"host": [
+										"{{baseUrl}}auth"
+									],
+									"path": [
+										"login"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "67"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"43-WEnpZB1UNXSV+nxZZKh1p8UquuE\""
+								},
+								{
+									"key": "Date",
+									"value": "Tue, 25 Nov 2025 13:38:38 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 401,\n    \"success\": false,\n    \"message\": \"Invalid credentials\"\n}"
+						}
+					]
+				},
+				{
+					"name": "Refresh",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"const data = pm.response.json();\r",
+									"\r",
+									"pm.environment.set(\"access_token\", data.data.access_token);\r",
+									"pm.environment.set(\"refresh_token\", data.data.refresh_token);"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "refresh_token",
+									"value": "{{vault:json-web-token}}",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "",
+									"type": "text",
+									"disabled": true
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}auth/refresh",
+							"host": [
+								"{{baseUrl}}auth"
+							],
+							"path": [
+								"refresh"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Item",
+			"item": [
+				{
+					"name": "Create Item",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{access_token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\" : \"Alat Pembersih Mesin\",\r\n    \"stock\" : 12\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}items",
+							"host": [
+								"{{baseUrl}}items"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "CREATED",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\" : \"Alat Pembersih Mesin\",\r\n    \"stock\" : 12\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}item",
+									"host": [
+										"{{baseUrl}}item"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "228"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"e4-VAGYco9C7sFgSR5er7jpg7HLSOE\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 03:05:28 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 201,\n    \"success\": true,\n    \"message\": \"Created\",\n    \"data\": {\n        \"id\": \"4d7c2698-5f73-46e2-a122-cf6d262d0c63\",\n        \"name\": \"Alat Pembersih Mesin\",\n        \"stock\": 12,\n        \"created_at\": \"2025-11-26T10:05:28.947Z\",\n        \"updated_at\": \"2025-11-26T10:05:28.947Z\"\n    }\n}"
+						},
+						{
+							"name": "FAIL",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\" : \"Alat Pembersih Mesin\",\r\n    \"stock\" : \"asd\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}item",
+									"host": [
+										"{{baseUrl}}item"
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "148"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"94-goDWc9Fo9ezOBlH+Ra6Qgh6gQfk\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 03:10:57 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 400,\n    \"success\": false,\n    \"message\": \"Bad Request\",\n    \"error\": [\n        {\n            \"path\": [\n                \"stock\"\n            ],\n            \"message\": \"Invalid input: expected number, received string\"\n        }\n    ]\n}"
+						},
+						{
+							"name": "TOKEN INVALID",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\" : \"Alat Pembersih Mesin\",\r\n    \"stock\" : 12\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}items",
+									"host": [
+										"{{baseUrl}}items"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "65"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"41-uE6eUStXZUVIMNlgT83plkTUEYA\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 04:30:47 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 403,\n    \"success\": false,\n    \"message\": \"Token tidak valid\"\n}"
+						}
+					]
+				},
+				{
+					"name": "Update Item",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{access_token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\" : \"Mesin V10\",\r\n    \"stock\" : 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}items/:id",
+							"host": [
+								"{{baseUrl}}items"
+							],
+							"path": [
+								":id"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": "a3648c6a-3749-4bf6-911b-e643dfd4789f"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "TOKEN INVALID",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\" : \"Alat Pembersih Mesin\",\r\n    \"stock\" : 12\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}items",
+									"host": [
+										"{{baseUrl}}items"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Content-Length",
+									"value": "65"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"41-uE6eUStXZUVIMNlgT83plkTUEYA\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 04:30:47 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 403,\n    \"success\": false,\n    \"message\": \"Token tidak valid\"\n}"
+						},
+						{
+							"name": "FAIL",
+							"originalRequest": {
+								"method": "PUT",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\" : \"Mesin V10\",\r\n    \"stock\" : 5\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}items/:id",
+									"host": [
+										"{{baseUrl}}items"
+									],
+									"path": [
+										":id"
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "a3648c6a-3749-4bf6-911b-e643dfd4789g"
+										}
+									]
+								}
+							},
+							"status": "Internal Server Error",
+							"code": 500,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "268"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"10c-W57aOGjOwmNZ1bC1PlIEGiXU9zI\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 05:00:12 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 500,\n    \"success\": false,\n    \"message\": \"Failed query: update \\\"items\\\" set \\\"name\\\" = $1, \\\"stock\\\" = $2 where \\\"items\\\".\\\"id\\\" = $3 returning \\\"id\\\", \\\"name\\\", \\\"stock\\\", \\\"created_at\\\", \\\"updated_at\\\"\\nparams: Mesin V10,5,a3648c6a-3749-4bf6-911b-e643dfd4789g\"\n}"
+						}
+					]
+				},
+				{
+					"name": "Get All Item",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{access_token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}items",
+							"host": [
+								"{{baseUrl}}items"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "com",
+									"description": "nama barang",
+									"disabled": true
+								},
+								{
+									"key": "created_from",
+									"value": "2025-11-23",
+									"description": "date",
+									"disabled": true
+								},
+								{
+									"key": "created_to",
+									"value": "2025-11-27",
+									"description": "date",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": null,
+									"description": "number",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": null,
+									"description": "number",
+									"disabled": true
+								},
+								{
+									"key": "order_by",
+									"value": "stock",
+									"description": "name/stock/created_at",
+									"disabled": true
+								},
+								{
+									"key": "order_dir",
+									"value": "desc",
+									"description": "desc/asc",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "TOKEN INVALID",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}items",
+									"host": [
+										"{{baseUrl}}items"
+									],
+									"query": [
+										{
+											"key": "name",
+											"value": "com",
+											"description": "nama barang",
+											"disabled": true
+										},
+										{
+											"key": "created_from",
+											"value": "2025-11-23",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "created_to",
+											"value": "2025-11-27",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "limit",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "page",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "order_by",
+											"value": "stock",
+											"description": "name/stock/created_at",
+											"disabled": true
+										},
+										{
+											"key": "order_dir",
+											"value": "desc",
+											"description": "desc/asc",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "65"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"41-uE6eUStXZUVIMNlgT83plkTUEYA\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 04:30:23 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [
+								{
+									"expires": "Invalid Date",
+									"domain": "",
+									"path": ""
+								}
+							],
+							"body": "{\n    \"status_code\": 403,\n    \"success\": false,\n    \"message\": \"Token tidak valid\"\n}"
+						},
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}items",
+									"host": [
+										"{{baseUrl}}items"
+									],
+									"query": [
+										{
+											"key": "name",
+											"value": "com",
+											"description": "nama barang",
+											"disabled": true
+										},
+										{
+											"key": "created_from",
+											"value": "2025-11-23",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "created_to",
+											"value": "2025-11-27",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "limit",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "page",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "order_by",
+											"value": "stock",
+											"description": "name/stock/created_at",
+											"disabled": true
+										},
+										{
+											"key": "order_dir",
+											"value": "desc",
+											"description": "desc/asc",
+											"disabled": true
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "609"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"261-RIDgYcwQ4/1afBUn6WiqS11uXwE\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 04:32:28 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [
+								{
+									"expires": "Invalid Date",
+									"domain": "",
+									"path": ""
+								}
+							],
+							"body": "{\n    \"status_code\": 200,\n    \"success\": true,\n    \"message\": \"OK\",\n    \"data\": [\n        {\n            \"id\": \"4d7c2698-5f73-46e2-a122-cf6d262d0c63\",\n            \"name\": \"Alat Pembersih Mesin\",\n            \"stock\": 12,\n            \"created_at\": \"2025-11-26T10:05:28.947Z\",\n            \"updated_at\": \"2025-11-26T10:05:28.947Z\"\n        },\n        {\n            \"id\": \"e8f741e7-de43-4a13-92b2-7dddc34bdac3\",\n            \"name\": \"Mesin Compressor\",\n            \"stock\": 4,\n            \"created_at\": \"2025-11-26T08:19:28.835Z\",\n            \"updated_at\": \"2025-11-26T08:19:28.835Z\"\n        },\n        {\n            \"id\": \"a3648c6a-3749-4bf6-911b-e643dfd4789f\",\n            \"name\": \"Mesin Compressor\",\n            \"stock\": 4,\n            \"created_at\": \"2025-11-26T08:13:27.459Z\",\n            \"updated_at\": \"2025-11-26T08:13:27.459Z\"\n        }\n    ],\n    \"meta_data\": {\n        \"total\": 3,\n        \"total_pages\": 1,\n        \"page\": 1,\n        \"limit\": 10\n    }\n}"
+						},
+						{
+							"name": "FAIL",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}items?order_dir=stock",
+									"host": [
+										"{{baseUrl}}items"
+									],
+									"query": [
+										{
+											"key": "name",
+											"value": "com",
+											"description": "nama barang",
+											"disabled": true
+										},
+										{
+											"key": "created_from",
+											"value": "2025-11-23",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "created_to",
+											"value": "2025-11-27",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "limit",
+											"value": "",
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "page",
+											"value": "",
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "order_by",
+											"value": "stock",
+											"description": "name/stock/created_at",
+											"disabled": true
+										},
+										{
+											"key": "order_dir",
+											"value": "stock",
+											"description": "desc/asc"
+										}
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "153"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"99-/yf5nIQzIFJb8yjFAC7CdXE3D2g\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 04:33:10 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 400,\n    \"success\": false,\n    \"message\": \"Bad Request\",\n    \"error\": [\n        {\n            \"path\": [\n                \"order_dir\"\n            ],\n            \"message\": \"Invalid option: expected one of \\\"asc\\\"|\\\"desc\\\"\"\n        }\n    ]\n}"
+						}
+					]
+				},
+				{
+					"name": "Get By ID",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{access_token}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}items/:id",
+							"host": [
+								"{{baseUrl}}items"
+							],
+							"path": [
+								":id"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "com",
+									"description": "nama barang",
+									"disabled": true
+								},
+								{
+									"key": "created_from",
+									"value": "2025-11-23",
+									"description": "date",
+									"disabled": true
+								},
+								{
+									"key": "created_to",
+									"value": "2025-11-27",
+									"description": "date",
+									"disabled": true
+								},
+								{
+									"key": "limit",
+									"value": null,
+									"description": "number",
+									"disabled": true
+								},
+								{
+									"key": "page",
+									"value": null,
+									"description": "number",
+									"disabled": true
+								},
+								{
+									"key": "order_by",
+									"value": "stock",
+									"description": "name/stock/created_at",
+									"disabled": true
+								},
+								{
+									"key": "order_dir",
+									"value": "desc",
+									"description": "desc/asc",
+									"disabled": true
+								}
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": "4d7c2698-5f73-46e2-a122-cf6d262d0c63"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "TOKEN INVALID",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}items/:id",
+									"host": [
+										"{{baseUrl}}items"
+									],
+									"path": [
+										":id"
+									],
+									"query": [
+										{
+											"key": "name",
+											"value": "com",
+											"description": "nama barang",
+											"disabled": true
+										},
+										{
+											"key": "created_from",
+											"value": "2025-11-23",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "created_to",
+											"value": "2025-11-27",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "limit",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "page",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "order_by",
+											"value": "stock",
+											"description": "name/stock/created_at",
+											"disabled": true
+										},
+										{
+											"key": "order_dir",
+											"value": "desc",
+											"description": "desc/asc",
+											"disabled": true
+										}
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": ""
+										}
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "65"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"41-uE6eUStXZUVIMNlgT83plkTUEYA\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 04:29:22 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [
+								{
+									"expires": "Invalid Date",
+									"domain": "",
+									"path": ""
+								}
+							],
+							"body": "{\n    \"status_code\": 403,\n    \"success\": false,\n    \"message\": \"Token tidak valid\"\n}"
+						},
+						{
+							"name": "FAIL",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}items/:id",
+									"host": [
+										"{{baseUrl}}items"
+									],
+									"path": [
+										":id"
+									],
+									"query": [
+										{
+											"key": "name",
+											"value": "com",
+											"description": "nama barang",
+											"disabled": true
+										},
+										{
+											"key": "created_from",
+											"value": "2025-11-23",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "created_to",
+											"value": "2025-11-27",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "limit",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "page",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "order_by",
+											"value": "stock",
+											"description": "name/stock/created_at",
+											"disabled": true
+										},
+										{
+											"key": "order_dir",
+											"value": "desc",
+											"description": "desc/asc",
+											"disabled": true
+										}
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": ""
+										}
+									]
+								}
+							},
+							"status": "Not Found",
+							"code": 404,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "56"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"38-PIKZlckS+3WBYV2WF5+eT3e8ARs\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 04:31:28 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 404,\n    \"success\": true,\n    \"message\": \"Not Found\"\n}"
+						},
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}items/:id",
+									"host": [
+										"{{baseUrl}}items"
+									],
+									"path": [
+										":id"
+									],
+									"query": [
+										{
+											"key": "name",
+											"value": "com",
+											"description": "nama barang",
+											"disabled": true
+										},
+										{
+											"key": "created_from",
+											"value": "2025-11-23",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "created_to",
+											"value": "2025-11-27",
+											"description": "date",
+											"disabled": true
+										},
+										{
+											"key": "limit",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "page",
+											"value": null,
+											"description": "number",
+											"disabled": true
+										},
+										{
+											"key": "order_by",
+											"value": "stock",
+											"description": "name/stock/created_at",
+											"disabled": true
+										},
+										{
+											"key": "order_dir",
+											"value": "desc",
+											"description": "desc/asc",
+											"disabled": true
+										}
+									],
+									"variable": [
+										{
+											"key": "id",
+											"value": "4d7c2698-5f73-46e2-a122-cf6d262d0c63"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "X-Powered-By",
+									"value": "Express"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Content-Length",
+									"value": "223"
+								},
+								{
+									"key": "ETag",
+									"value": "W/\"df-vP2jEixMW1IM6ICucDKJSrjJUik\""
+								},
+								{
+									"key": "Date",
+									"value": "Wed, 26 Nov 2025 04:31:57 GMT"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Keep-Alive",
+									"value": "timeout=5"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status_code\": 200,\n    \"success\": true,\n    \"message\": \"OK\",\n    \"data\": {\n        \"id\": \"4d7c2698-5f73-46e2-a122-cf6d262d0c63\",\n        \"name\": \"Alat Pembersih Mesin\",\n        \"stock\": 12,\n        \"created_at\": \"2025-11-26T10:05:28.947Z\",\n        \"updated_at\": \"2025-11-26T10:05:28.947Z\"\n    }\n}"
+						}
+					]
+				}
+			]
+		}
+	]
+}
